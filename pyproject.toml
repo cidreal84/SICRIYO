@@ -1,0 +1,25 @@
+[project]
+name = "sicriyo"
+version = "0.1.0"
+description = "Computational neuroscience from sensory input to neural networks"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+gui = ["PySide6"]
+
+[project.scripts]
+sicriyo-lab = "gui.app:main"
+neurotouch-lab = "gui.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
