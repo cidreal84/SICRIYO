@@ -1,0 +1,19 @@
+{
+  "model_scope": "illustrative SA-I-like mapping; not biologically calibrated",
+  "indentation_depth_mm": 0.4,
+  "static_gain_ua_cm2_per_mm": 20.0,
+  "dynamic_gain_ua_cm2_per_mm_per_ms": 100.0,
+  "cell0_spike_times_ms": [
+    7.0556528275568455,
+    23.295458962936863,
+    39.31256466797982,
+    51.217919126476254
+  ],
+  "cell1_spike_times_ms": [
+    9.688696440928336,
+    25.97544046455256,
+    42.00645572460052,
+    54.30403498823325
+  ],
+  "synapse_weight_mS_cm2": 0.3
+}

@@ -1,0 +1,23 @@
+{
+  "model_scope": "illustrative SA-I-like vs RA-I-like mappings; not biologically calibrated",
+  "indentation_depth_mm": 0.4,
+  "hold_window_ms": [
+    9.0,
+    49.0
+  ],
+  "sai_static_gain_ua_cm2_per_mm": 20.0,
+  "sai_dynamic_gain_ua_cm2_per_mm_per_ms": 100.0,
+  "rai_dynamic_gain_ua_cm2_per_mm_per_ms": 120.0,
+  "sai_spike_times_ms": [
+    7.0556528275568455,
+    23.295458962936863,
+    39.31256466797982,
+    51.217919126476254
+  ],
+  "rai_spike_times_ms": [
+    6.988828842773514,
+    50.98921299097288
+  ],
+  "sai_hold_spike_count": 2,
+  "rai_hold_spike_count": 0
+}
