@@ -104,13 +104,4 @@ Units everywhere: ms, mV, uF/cm^2, mS/cm^2, uA/cm^2, degC.
 
 ## License
 
-Copyright (c) 2026 Kevin (`cidreal84`). All rights reserved.
-
-**SICRIYO** (formerly *NeuroTouch*) is source-available under a custom limited-use license:
-
-- **Permitted:** viewing, running, and modifying the code for personal, educational, or non-commercial
-  research purposes.
-- **Restricted:** commercial use, redistribution, and distribution of modified versions require prior
-  written permission from the copyright holder.
-
-See `LICENSE` for full terms.
+SICRIYO is released under the MIT License. See `LICENSE` for the full text.
