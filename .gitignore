@@ -1,0 +1,16 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Editor/tool backups
+*.xcodemate-backup-*
+*.folder-editor-backup-*
+preditions.md
+neuron_run3.csv
